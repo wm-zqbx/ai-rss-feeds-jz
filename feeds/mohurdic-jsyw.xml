@@ -4,11 +4,17 @@
         <title>住房和城乡建设部信息中心建设要闻</title>
         <link>https://www.mohurdic.org.cn/xw/jsyw/index.html</link>
         <description>住房和城乡建设部信息中心建设要闻</description>
-        <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/wm-zqbx/ai-rss-feeds)</generator>
         <language>zh-CN</language>
         <atom:link href="https://raw.githubusercontent.com/wm-zqbx/ai-rss-feeds/main/feeds/mohurdic-jsyw.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[全国住房城乡建设系统优化政务服务提升行政效能现场会暨网络安全工作会在蓉召开]]></title>
+            <link>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_263298325.html</link>
+            <guid>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_263298325.html</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[全国住房城乡建设系统数字住建建设推进会在杭州召开]]></title>
             <link>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_833794728.html</link>
@@ -92,12 +98,6 @@
             <link>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_322652687.html</link>
             <guid>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_322652687.html</guid>
             <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[住房城乡建设部印发房屋建筑和市政基础设施工程施工安全监督书电子证照标准]]></title>
-            <link>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_907952184.html</link>
-            <guid>https://www.mohurdic.org.cn/xw/jsyw/art/2026/art_907952184.html</guid>
-            <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
